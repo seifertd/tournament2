@@ -1,6 +1,8 @@
 = tournament2
 
-Description goes here.
+*DEPRECATED:* this project is no longer maintained and the repository is
+archived (read-only). It is kept for reference only; its dependencies are
+out of date and have known security advisories, so do not use it in new work.
 
 == Contributing to tournament2
  
